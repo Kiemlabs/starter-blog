@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Loose Leaf</title>
+<link>https://looseleaf.example/</link>
+<description>A notebook about the everyday web</description>
+<item>
+  <title>Testing a page with paper</title>
+  <description>A printer caught a menu bug that three screen sizes missed.</description>
+  <category>Interfaces</category>
+  <link>https://looseleaf.example/notes/paper/</link>
+  <guid>https://looseleaf.example/notes/paper/</guid>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>What survives a lost signal?</title>
+  <description>On a train between two tunnels, the order of the markup suddenly mattered.</description>
+  <category>HTML</category>
+  <link>https://looseleaf.example/notes/static/</link>
+  <guid>https://looseleaf.example/notes/static/</guid>
+  <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>The names we keep</title>
+  <description>How changing a field label made a small publishing tool easier to use.</description>
+  <category>Design systems</category>
+  <link>https://looseleaf.example/notes/names/</link>
+  <guid>https://looseleaf.example/notes/names/</guid>
+  <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+</channel></rss>

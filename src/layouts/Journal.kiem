@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.meta.title }}</title>
+    <meta name="description" data-bind-content="props.meta.description">
+    <link rel="canonical" data-bind-href="props.meta.url">
+    <meta property="og:url" data-bind-content="props.meta.url">
+    <meta property="og:title" data-bind-content="props.meta.title">
+    <meta property="og:description" data-bind-content="props.meta.description">
+    <meta property="og:image" data-bind-content="props.meta.image">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="Loose Leaf">
+  </head>
+  <body>
+    <a class="skip" href="#notes">Skip to notes</a>
+    <header>
+      <a class="wordmark" href="/"><span aria-hidden="true">✹</span> Loose Leaf</a>
+      <a href="/feed.xml">RSS feed ↗</a>
+    </header>
+    <main id="notes"><slot /></main>
+    <footer><span>Written by Robin Wells</span><a href="#notes">Back to top ↑</a></footer>
+  </body>
+</html>

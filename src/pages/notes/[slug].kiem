@@ -1,0 +1,10 @@
+<Journal data-bind-meta="post">
+  <article class="note">
+    <a href="/">← All notes</a>
+    <h1>{{ post.title }}</h1>
+    <p class="label">{{ post.category }} · <time data-bind-datetime="post.date">{{ post.published }}</time></p>
+    <img data-bind-src="post.cover" width="640" height="410" alt="">
+    <div data-markdown="body" />
+    <a data-bind-href="next.href">Read next · {{ next.title }} →</a>
+  </article>
+</Journal>

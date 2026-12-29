@@ -1,0 +1,20 @@
+<Journal data-bind-meta="meta">
+  <h1>A notebook about<br>the <em>everyday</em> web.</h1>
+  <article class="feature" data-if="feature">
+    <img data-bind-src="feature.cover" width="640" height="410" alt="">
+    <div>
+      <p class="label">{{ feature.category }} · <time data-bind-datetime="feature.date">{{ feature.published }}</time></p>
+      <h2><a data-bind-href="feature.href">{{ feature.title }}</a></h2>
+      <p>{{ feature.description }}</p>
+      <span class="arrow" aria-hidden="true">↗</span>
+    </div>
+  </article>
+  <section class="archive">
+    <h2 class="label">Earlier notes</h2>
+    <article data-each="post of archive">
+      <img data-bind-src="post.cover" width="640" height="410" alt="">
+      <h3><a data-bind-href="post.href">{{ post.title }}</a></h3>
+      <time data-bind-datetime="post.date">{{ post.published }}</time>
+    </article>
+  </section>
+</Journal>

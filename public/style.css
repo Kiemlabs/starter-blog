@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ul,ol{margin:0}
+body{line-height:1.55;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-10rem;background:white;color:black;padding:.6rem;z-index:5}
+.skip:focus{top:1rem}
+h1,h2,h3{line-height:1.05;text-wrap:balance}
+p{max-width:66ch}
+body{background:#f9f6ec;color:#292b21;width:min(1080px,88%);margin:auto;font:1.15rem/1.5 Georgia,serif}
+header,footer,.label,time,.note>a{font:500 .9rem/1.5 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0;gap:1rem}
+header{border-bottom:1px solid}
+footer{border-top:1px solid;margin-top:5rem}
+.wordmark{font:bold 1.5rem Georgia,serif;letter-spacing:-.06em;text-decoration:none}
+.wordmark span,h1 em,.arrow{color:#bc4020}
+h1{font-size:clamp(2.5rem,8vw,6.6rem);font-weight:400;line-height:.98;letter-spacing:-.065em;margin:.75em 0}
+h2,h3{font-weight:400;letter-spacing:-.04em}
+.feature{display:grid;grid-template-columns:1.22fr 1fr;gap:6%;align-items:center;border-top:1px solid;padding-block:2rem}
+.feature img,.note img{width:100%}
+.feature h2{font-size:clamp(2rem,4vw,3.8rem);margin:.35em 0}
+.label,.label time{font:600 .75rem/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}
+.arrow{font-size:2rem}
+.archive{margin-top:2rem}
+.archive h2{padding-bottom:.8rem;border-bottom:1px solid}
+.archive article{display:grid;grid-template-columns:95px 1fr auto;gap:1.2rem;align-items:center;padding:1.4rem 0;border-bottom:1px solid #c9c7bc}
+h3{font-size:clamp(1.6rem,3vw,2.4rem)}
+.feature,.archive article{position:relative}
+h2 a,h3 a{text-decoration:none}
+h2 a:after,h3 a:after{content:"";position:absolute;inset:0}
+article a:hover,article:has(a:hover) h2,article:has(a:hover) h3{color:#a93515;text-decoration:underline}
+.note{width:min(100%,660px);margin:3rem auto;font-size:1.3rem;line-height:1.7}
+.note h1{font-size:clamp(2.8rem,6vw,5.6rem);margin:.5em 0}
+.note img{margin:2rem 0}
+.note div>*{margin-bottom:1.3rem}
+.note h2{margin-top:2rem}
+.note pre{padding:1.4rem;background:#25261b;color:#f9f6ec;overflow:auto;font-size:1rem}
+@media(max-width:680px){
+  .feature{grid-template-columns:1fr;gap:1.5rem}
+  .archive article{grid-template-columns:72px 1fr;gap:.45rem 1rem}
+  .archive img{grid-row:span 2}
+  .archive time{grid-column:2}
+}
